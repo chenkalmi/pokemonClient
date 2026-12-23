@@ -38,3 +38,13 @@ button:hover {
 .card h2 {
     text-transform: capitalize;
 }
+
+/* Water Pokemon */
+.card.water {
+    background-color: blue;
+}
+
+/* Fire Pokemon */
+.card.fire {
+    background-color: orange;
+}
